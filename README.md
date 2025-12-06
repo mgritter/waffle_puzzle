@@ -13,7 +13,7 @@ The enumeration shows that for a 6x6 grid there are:
 32 puzzles with 6 squares filled (and any five of them would not give a unique solution.)
 206 puzzles with 7 squares filled
 
-See [waffles-6.png](waffles-6.png) for a visualization of these minimal puzzles.  Other results are listed in [results.md](results.md).
+See [waffles-6.png](waffles-6.png) for a visualization of these minimal puzzles.  Other results are listed in [results.txt](results.txt).
 
 #ProcJam
  
